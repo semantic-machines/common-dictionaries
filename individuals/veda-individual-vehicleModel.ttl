@@ -1489,3 +1489,9 @@ d:a8kmi8te04qz6snl49ubtjk6z1e
   rdfs:label "Kaiyi"@en ;
   rdfs:comment "Кайи Кайя Кайа" ;
 .
+d:jw8groblwlzj7z0a233v6txm1a
+    a v-s:VehicleModel;
+  rdfs:label "Freightliner"@ru ;
+  rdfs:label "Freightliner"@en ;
+  rdfs:comment "Фредлайнер" ;
+.
