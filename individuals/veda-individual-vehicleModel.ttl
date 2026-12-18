@@ -1495,3 +1495,9 @@ d:jw8groblwlzj7z0a233v6txm1a
   rdfs:label "Freightliner"@en ;
   rdfs:comment "Фредлайнер" ;
 .
+d:mb3ebqzxoqvpggu8vq5jyvql2d
+    a v-s:VehicleModel;
+  rdfs:label "SHERP"@ru ;
+  rdfs:label "SHERP"@en ;
+  rdfs:comment "Шерп Шэрп" ;
+.
